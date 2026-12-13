@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-12T19:00:41.758Z",
-  "repositoryCount": 24,
+  "lastSyncedAt": "2026-12-13T18:34:35.596Z",
+  "repositoryCount": 21,
   "owner": {
     "fullName": "Chethan Kumar B S",
     "displayName": "Chethan Kumar",
@@ -17,6 +17,78 @@
     "location": "Bengaluru, India"
   },
   "projects": [
+    {
+      "id": "spelling-corrector",
+      "name": "Spelling-Corrector",
+      "slug": "spelling-corrector",
+      "headline": "Public engineering repository.",
+      "description": "Repository under active engineering.",
+      "category": "NLP & Language Systems",
+      "technologies": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "repositoryUrl": "https://github.com/StratagemVX/Spelling-Corrector",
+      "liveDemoUrl": null,
+      "isFeatured": false,
+      "status": "Active Engineering",
+      "problemStatement": "Problem statement and scope documented in repository.",
+      "purpose": "Engineered as part of active development portfolio.",
+      "targetUsers": "Developers and engineering reviewers.",
+      "keyCapabilities": [
+        "Modular codebase",
+        "Version controlled on GitHub"
+      ],
+      "architectureOverview": "Architecture documented in repository source files.",
+      "myContribution": "Original repository implementation.",
+      "technicalChallenges": [
+        "Iterative system design and testing."
+      ],
+      "limitations": "None documented in repository.",
+      "futureWork": [
+        "Continued feature development."
+      ],
+      "lastUpdated": "2026-12-13T13:55:44Z",
+      "defaultBranch": "main",
+      "sourceOfTruth": "github-api",
+      "lastSyncedAt": "2026-12-13T18:34:35.593Z"
+    },
+    {
+      "id": "medical-queue",
+      "name": "Medical-queue",
+      "slug": "medical-queue",
+      "headline": "Public engineering repository.",
+      "description": "Repository under active engineering.",
+      "category": "Full-Stack Development",
+      "technologies": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "repositoryUrl": "https://github.com/StratagemVX/Medical-queue",
+      "liveDemoUrl": null,
+      "isFeatured": false,
+      "status": "Active Engineering",
+      "problemStatement": "Problem statement and scope documented in repository.",
+      "purpose": "Engineered as part of active development portfolio.",
+      "targetUsers": "Developers and engineering reviewers.",
+      "keyCapabilities": [
+        "Modular codebase",
+        "Version controlled on GitHub"
+      ],
+      "architectureOverview": "Architecture documented in repository source files.",
+      "myContribution": "Original repository implementation.",
+      "technicalChallenges": [
+        "Iterative system design and testing."
+      ],
+      "limitations": "None documented in repository.",
+      "futureWork": [
+        "Continued feature development."
+      ],
+      "lastUpdated": "2026-12-13T13:15:56Z",
+      "defaultBranch": "main",
+      "sourceOfTruth": "github-api",
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
+    },
     {
       "id": "full-stack-architecture-",
       "name": "Full-Stack-Architecture-",
@@ -51,7 +123,7 @@
       "lastUpdated": "2026-12-12T13:12:39Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "webpulse",
@@ -87,43 +159,7 @@
       "lastUpdated": "2026-12-08T17:38:55Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
-    },
-    {
-      "id": "fullstack-universe",
-      "name": "fullstack-universe",
-      "slug": "fullstack-universe",
-      "headline": "Public engineering repository.",
-      "description": "Repository under active engineering.",
-      "category": "Full-Stack Development",
-      "technologies": [
-        "TypeScript"
-      ],
-      "language": "TypeScript",
-      "repositoryUrl": "https://github.com/StratagemVX/fullstack-universe",
-      "liveDemoUrl": null,
-      "isFeatured": false,
-      "status": "Active Engineering",
-      "problemStatement": "Problem statement and scope documented in repository.",
-      "purpose": "Engineered as part of active development portfolio.",
-      "targetUsers": "Developers and engineering reviewers.",
-      "keyCapabilities": [
-        "Modular codebase",
-        "Version controlled on GitHub"
-      ],
-      "architectureOverview": "Architecture documented in repository source files.",
-      "myContribution": "Original repository implementation.",
-      "technicalChallenges": [
-        "Iterative system design and testing."
-      ],
-      "limitations": "None documented in repository.",
-      "futureWork": [
-        "Continued feature development."
-      ],
-      "lastUpdated": "2026-12-08T14:11:11Z",
-      "defaultBranch": "main",
-      "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "api-universe",
@@ -159,7 +195,7 @@
       "lastUpdated": "2026-12-07T19:00:37Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "sdc-activity",
@@ -195,7 +231,7 @@
       "lastUpdated": "2026-12-07T11:20:18Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "shadowcommunication",
@@ -231,7 +267,7 @@
       "lastUpdated": "2026-12-07T10:28:24Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "data-shadow-web",
@@ -268,43 +304,7 @@
       "lastUpdated": "2026-12-07T04:37:16Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
-    },
-    {
-      "id": "github-interactive-webpage",
-      "name": "Github-interactive-webpage",
-      "slug": "github-interactive-webpage",
-      "headline": "Public engineering repository.",
-      "description": "Repository under active engineering.",
-      "category": "Full-Stack Development",
-      "technologies": [
-        "Code"
-      ],
-      "language": "Code",
-      "repositoryUrl": "https://github.com/StratagemVX/Github-interactive-webpage",
-      "liveDemoUrl": null,
-      "isFeatured": false,
-      "status": "Active Engineering",
-      "problemStatement": "Problem statement and scope documented in repository.",
-      "purpose": "Engineered as part of active development portfolio.",
-      "targetUsers": "Developers and engineering reviewers.",
-      "keyCapabilities": [
-        "Modular codebase",
-        "Version controlled on GitHub"
-      ],
-      "architectureOverview": "Architecture documented in repository source files.",
-      "myContribution": "Original repository implementation.",
-      "technicalChallenges": [
-        "Iterative system design and testing."
-      ],
-      "limitations": "None documented in repository.",
-      "futureWork": [
-        "Continued feature development."
-      ],
-      "lastUpdated": "2026-12-05T22:40:22Z",
-      "defaultBranch": "main",
-      "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "myportfolio",
@@ -340,7 +340,7 @@
       "lastUpdated": "2026-11-12T14:37:29Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "birthdaysurprizee",
@@ -376,7 +376,7 @@
       "lastUpdated": "2026-11-12T10:59:28Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "stratagemvx",
@@ -412,7 +412,7 @@
       "lastUpdated": "2026-11-12T10:03:33Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "shadowcomm",
@@ -452,7 +452,7 @@
       "lastUpdated": "2026-11-10T14:24:21Z",
       "defaultBranch": "maintenance/repository-quality-improvements",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "lab-project",
@@ -488,7 +488,7 @@
       "lastUpdated": "2026-11-10T14:24:13Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.594Z"
     },
     {
       "id": "dravidproject",
@@ -524,7 +524,7 @@
       "lastUpdated": "2026-11-10T14:22:59Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "amulya-portfolio-webpage",
@@ -560,7 +560,7 @@
       "lastUpdated": "2026-11-10T14:22:02Z",
       "defaultBranch": "main",
       "sourceOfTruth": "github-api",
-      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "microfinance",
@@ -602,7 +602,7 @@
       "lastUpdated": "2026-11-10T14:21:45Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "karnextracker",
@@ -644,7 +644,7 @@
       "lastUpdated": "2026-11-10T14:20:03Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "lab-clarity-final",
@@ -683,54 +683,7 @@
       "lastUpdated": "2026-11-10T14:20:01Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
-    },
-    {
-      "id": "queue-buddy-final",
-      "name": "MediQueue",
-      "slug": "mediqueue",
-      "headline": "Real-Time Hospital Queue Orchestration & Patient Throughput Platform",
-      "description": "Full-stack healthcare queue management system utilizing React, TypeScript, Supabase PostgreSQL, and WebSockets to optimize patient intake and consultation workflows.",
-      "category": "Full-Stack Development",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Supabase",
-        "PostgreSQL",
-        "WebSockets",
-        "Tailwind CSS"
-      ],
-      "language": "TypeScript",
-      "repositoryUrl": "https://github.com/StratagemVX/Queue-buddy-final",
-      "liveDemoUrl": null,
-      "isFeatured": true,
-      "status": "Implemented",
-      "problemStatement": "Hospital outpatient departments experience chaotic bottlenecks, opaque wait times, and high receptionist administrative burdens due to manual token and queue handling.",
-      "purpose": "Provide a synchronized, three-portal system (Patient, Doctor, Administrator) that calculates dynamic wait times and coordinates patient flow in real time.",
-      "targetUsers": "Hospital outpatient clinics, attending physicians, intake staff, and arriving patients.",
-      "keyCapabilities": [
-        "Role-based portal architecture: Patient Token Tracker, Doctor Consultation Desk, Hospital Administrator Console",
-        "Real-time WebSocket event propagation for live token position changes",
-        "Estimated wait time calculation based on historical consultation durations per department",
-        "Doctor consultation lifecycle management: Call Next, In Consultation, Complete, No Show",
-        "Automated queue prioritization for urgent medical triage cases"
-      ],
-      "architectureOverview": "React client with role-based routing connecting to Supabase for Postgres relational storage, Row-Level Security (RLS) policies, and real-time WebSocket channel subscriptions for queue state broadcasts.",
-      "systemFlowDiagram": "Patient Booking -> Token Generation -> Supabase Realtime Channel -> Doctor Desk Call -> Patient Notification",
-      "myContribution": "Engineered the Doctor and Patient real-time views, configured database schemas and RLS security policies, and implemented token queue state machines.",
-      "technicalChallenges": [
-        "Handling concurrent token requests without race conditions in token counter increments under heavy intake load.",
-        "Maintaining persistent WebSocket subscriptions across mobile browsers during intermittent cellular connectivity drops."
-      ],
-      "limitations": "Currently designed for single-facility operations; multi-hospital federation requires tenant isolation schema changes.",
-      "futureWork": [
-        "SMS and WhatsApp gateway webhooks for token updates without requiring an active browser tab.",
-        "Predictive AI consultation duration forecasting using historical patient acuity metrics."
-      ],
-      "lastUpdated": "2026-11-10T14:19:57Z",
-      "defaultBranch": "main",
-      "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "arogyamitraa",
@@ -776,7 +729,7 @@
       "lastUpdated": "2026-11-10T14:19:55Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "secret-snap",
@@ -822,7 +775,7 @@
       "lastUpdated": "2026-11-10T14:19:52Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
-      "lastSyncedAt": "2026-12-12T19:00:41.758Z"
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
     },
     {
       "id": "major-project",
@@ -867,6 +820,125 @@
         "Export inference graph to ONNX runtime for deployment on low-power edge gateways."
       ],
       "lastUpdated": "2026-11-10T14:19:49Z",
+      "defaultBranch": "main",
+      "sourceOfTruth": "curated-sync",
+      "lastSyncedAt": "2026-12-13T18:34:35.595Z"
+    },
+    {
+      "id": "fullstack-universe",
+      "name": "fullstack-universe",
+      "slug": "fullstack-universe",
+      "headline": "Public engineering repository.",
+      "description": "Repository under active engineering.",
+      "category": "Full-Stack Development",
+      "technologies": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "repositoryUrl": "https://github.com/StratagemVX/fullstack-universe",
+      "liveDemoUrl": null,
+      "isFeatured": false,
+      "status": "Active Engineering",
+      "problemStatement": "Problem statement and scope documented in repository.",
+      "purpose": "Engineered as part of active development portfolio.",
+      "targetUsers": "Developers and engineering reviewers.",
+      "keyCapabilities": [
+        "Modular codebase",
+        "Version controlled on GitHub"
+      ],
+      "architectureOverview": "Architecture documented in repository source files.",
+      "myContribution": "Original repository implementation.",
+      "technicalChallenges": [
+        "Iterative system design and testing."
+      ],
+      "limitations": "None documented in repository.",
+      "futureWork": [
+        "Continued feature development."
+      ],
+      "lastUpdated": "2026-12-08T14:11:11Z",
+      "defaultBranch": "main",
+      "sourceOfTruth": "github-api",
+      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+    },
+    {
+      "id": "github-interactive-webpage",
+      "name": "Github-interactive-webpage",
+      "slug": "github-interactive-webpage",
+      "headline": "Public engineering repository.",
+      "description": "Repository under active engineering.",
+      "category": "Full-Stack Development",
+      "technologies": [
+        "Code"
+      ],
+      "language": "Code",
+      "repositoryUrl": "https://github.com/StratagemVX/Github-interactive-webpage",
+      "liveDemoUrl": null,
+      "isFeatured": false,
+      "status": "Active Engineering",
+      "problemStatement": "Problem statement and scope documented in repository.",
+      "purpose": "Engineered as part of active development portfolio.",
+      "targetUsers": "Developers and engineering reviewers.",
+      "keyCapabilities": [
+        "Modular codebase",
+        "Version controlled on GitHub"
+      ],
+      "architectureOverview": "Architecture documented in repository source files.",
+      "myContribution": "Original repository implementation.",
+      "technicalChallenges": [
+        "Iterative system design and testing."
+      ],
+      "limitations": "None documented in repository.",
+      "futureWork": [
+        "Continued feature development."
+      ],
+      "lastUpdated": "2026-12-05T22:40:22Z",
+      "defaultBranch": "main",
+      "sourceOfTruth": "github-api",
+      "lastSyncedAt": "2026-12-12T19:00:41.757Z"
+    },
+    {
+      "id": "queue-buddy-final",
+      "name": "MediQueue",
+      "slug": "mediqueue",
+      "headline": "Real-Time Hospital Queue Orchestration & Patient Throughput Platform",
+      "description": "Full-stack healthcare queue management system utilizing React, TypeScript, Supabase PostgreSQL, and WebSockets to optimize patient intake and consultation workflows.",
+      "category": "Full-Stack Development",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "WebSockets",
+        "Tailwind CSS"
+      ],
+      "language": "TypeScript",
+      "repositoryUrl": "https://github.com/StratagemVX/Queue-buddy-final",
+      "liveDemoUrl": null,
+      "isFeatured": true,
+      "status": "Implemented",
+      "problemStatement": "Hospital outpatient departments experience chaotic bottlenecks, opaque wait times, and high receptionist administrative burdens due to manual token and queue handling.",
+      "purpose": "Provide a synchronized, three-portal system (Patient, Doctor, Administrator) that calculates dynamic wait times and coordinates patient flow in real time.",
+      "targetUsers": "Hospital outpatient clinics, attending physicians, intake staff, and arriving patients.",
+      "keyCapabilities": [
+        "Role-based portal architecture: Patient Token Tracker, Doctor Consultation Desk, Hospital Administrator Console",
+        "Real-time WebSocket event propagation for live token position changes",
+        "Estimated wait time calculation based on historical consultation durations per department",
+        "Doctor consultation lifecycle management: Call Next, In Consultation, Complete, No Show",
+        "Automated queue prioritization for urgent medical triage cases"
+      ],
+      "architectureOverview": "React client with role-based routing connecting to Supabase for Postgres relational storage, Row-Level Security (RLS) policies, and real-time WebSocket channel subscriptions for queue state broadcasts.",
+      "systemFlowDiagram": "Patient Booking -> Token Generation -> Supabase Realtime Channel -> Doctor Desk Call -> Patient Notification",
+      "myContribution": "Engineered the Doctor and Patient real-time views, configured database schemas and RLS security policies, and implemented token queue state machines.",
+      "technicalChallenges": [
+        "Handling concurrent token requests without race conditions in token counter increments under heavy intake load.",
+        "Maintaining persistent WebSocket subscriptions across mobile browsers during intermittent cellular connectivity drops."
+      ],
+      "limitations": "Currently designed for single-facility operations; multi-hospital federation requires tenant isolation schema changes.",
+      "futureWork": [
+        "SMS and WhatsApp gateway webhooks for token updates without requiring an active browser tab.",
+        "Predictive AI consultation duration forecasting using historical patient acuity metrics."
+      ],
+      "lastUpdated": "2026-11-10T14:19:57Z",
       "defaultBranch": "main",
       "sourceOfTruth": "curated-sync",
       "lastSyncedAt": "2026-12-12T19:00:41.758Z"
